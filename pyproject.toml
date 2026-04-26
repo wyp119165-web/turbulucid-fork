@@ -28,6 +28,7 @@ Homepage = "https://github.com/timofeymukha/turbulucid"
 
 [project.scripts]
 averageAlongAxis = "turbulucid.bin.averageAlongAxis:main"
+wakeCsvHalfwidth = "turbulucid.bin.wake_csv_halfwidth:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
